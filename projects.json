@@ -1,5 +1,13 @@
 [
   {
+    "title": "ADALA: Arabic Manuscript Layout Benchmark",
+    "category": "Layout Analysis",
+    "description": "495 human-reviewed pages with pixel-level masks distinguishing main text from marginalia, benchmarking 27 CNN and Transformer models.",
+    "thumbnail": "assets/thumbnails/adala-benchmark.jpg",
+    "url": "https://al-irth.github.io/ADALA-Benchmark/",
+    "tags": ["Pixel-Level Masks", "Marginalia", "SAM-Assisted"]
+  },
+  {
     "title": "Quranic Layout Analysis",
     "category": "Layout Analysis",
     "description": "Annotated pages with bounding boxes and polygons for text lines, verse markers, margins, and illuminations.",
