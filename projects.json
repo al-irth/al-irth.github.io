@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Quranic Layout Analysis",
+    "category": "Layout Analysis",
+    "description": "Annotated pages with bounding boxes and polygons for text lines, verse markers, margins, and illuminations.",
+    "thumbnail": "assets/thumbnails/quran-layout.jpg",
+    "url": "https://al-irth.github.io/Layout-Analysis-Quranic/",
+    "tags": ["COCO Format", "Layout", "Religious Texts"]
+  },
+  {
+    "title": "Historical Cookbooks OCR",
+    "category": "OCR",
+    "description": "Transcribed line images from medieval Arabic culinary manuscripts featuring diverse historical scripts.",
+    "thumbnail": "assets/thumbnails/cookbooks-ocr.jpg",
+    "url": "https://al-irth.github.io/Cooking-Manuscripts-OCR/",
+    "tags": ["Line-level OCR", "Rare Scripts", "Culinary"]
+  },
+  {
+    "title": "Baseline Models & Benchmarks",
+    "category": "Baselines",
+    "description": "Reproducible PyTorch training scripts, evaluation metrics, and starter notebooks for all Al-Irth challenges.",
+    "thumbnail": "assets/thumbnails/baselines.jpg",
+    "url": "https://al-irth.github.io/Baselines-Models/",
+    "tags": ["PyTorch", "Evaluation", "Starter Code"]
+  }
+]
