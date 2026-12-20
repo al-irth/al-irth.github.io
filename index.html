@@ -379,8 +379,7 @@
   </footer>
 
   <script>
-    // Fallback data if projects.json isn't loaded (e.g., when opening locally via file://)
-    const FALLBACK_PROJECTS = [
+    const PROJECTS = [
       {
         title: "ADALA: Arabic Manuscript Layout Benchmark",
         category: "Layout Analysis",
@@ -415,7 +414,6 @@
       }
     ];
 
-    // Clean SVG placeholder if a thumbnail image hasn't been uploaded yet
     const PLACEHOLDER_SVG =
       "data:image/svg+xml;utf8," +
       encodeURIComponent(
@@ -426,21 +424,7 @@
         </svg>`
       );
 
-    let allProjects = [];
     let activeCategory = "All";
-
-    async function init() {
-      try {
-        const res = await fetch("projects.json");
-        if (!res.ok) throw new Error("Failed to fetch projects.json");
-        allProjects = await res.json();
-      } catch {
-        allProjects = FALLBACK_PROJECTS;
-      }
-
-      buildFilters(allProjects);
-      renderProjects();
-    }
 
     function buildFilters(projects) {
       const filterBar = document.getElementById("filter-bar");
@@ -463,7 +447,7 @@
       const grid = document.getElementById("project-grid");
       const query = document.getElementById("search-input").value.trim().toLowerCase();
 
-      const filtered = allProjects.filter(p => {
+      const filtered = PROJECTS.filter(p => {
         const matchesCat = activeCategory === "All" || p.category === activeCategory;
         const matchesQuery =
           !query ||
@@ -501,7 +485,8 @@
     }
 
     document.getElementById("search-input").addEventListener("input", renderProjects);
-    init();
+    buildFilters(PROJECTS);
+    renderProjects();
   </script>
 </body>
 </html>
