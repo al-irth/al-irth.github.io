@@ -1,4 +1,4 @@
-![Al-Irth Platform Banner](assets/banner.jpg)
+![Al-Irth Platform Banner](assets/thumbnails/banner.jpg)
 
 # 📜 Al-Irth Platform | منصة الإرث
 
