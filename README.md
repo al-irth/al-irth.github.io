@@ -1,6 +1,6 @@
-![Irth Platform Banner](assets/banner.jpg)
+![Al-Irth Platform Banner](assets/banner.jpg)
 
-# 📜 Irth Platform | منصة إرث
+# 📜 Al-Irth Platform | منصة الإرث
 
 **An open-source research hub for Arabic manuscript datasets, benchmarks, and Computer Vision challenges.**
 
@@ -9,7 +9,7 @@
 ---
 
 ## 📖 About the Platform
-**Irth Platform (منصة إرث)** aims to bridge Arabic cultural heritage and modern AI. We collect, curate, and annotate historical Arabic manuscripts across diverse domains—from Quranic and religious texts to scientific treatises and historical cookbooks—to provide standardized, labeled datasets for researchers.
+**Al-Irth Platform (منصة الإرث)** aims to bridge Arabic cultural heritage and modern AI. We collect, curate, and annotate historical Arabic manuscripts across diverse domains—from Quranic and religious texts to scientific treatises and historical cookbooks—to provide standardized, labeled datasets for researchers.
 
 Our benchmarks target core Document Image Analysis challenges, including:
 - **Document Layout Analysis** (lines, margins, ornaments, and marginalia)
@@ -31,7 +31,7 @@ Our benchmarks target core Document Image Analysis challenges, including:
 ---
 
 ## 🏗️ About This Repository
-This repository powers the **main landing page** for **Irth Platform (منصة إرث)** using a **Hub-and-Spoke** architecture:
+This repository powers the **main landing page** for **Al-Irth Platform (منصة الإرث)** using a **Hub-and-Spoke** architecture:
 - **This repo (`al-irth.github.io`)** acts as the central visual directory with clickable project thumbnails.
 - **Individual sub-projects** live in their own repositories under the `al-irth` organization and publish their own dedicated pages (e.g., `https://al-irth.github.io/ADALA-Benchmark/`).
 
@@ -40,7 +40,7 @@ This repository powers the **main landing page** for **Irth Platform (منصة �
 al-irth.github.io/
 ├── index.html                  # Main landing page with the clickable project grid
 ├── assets/
-│   ├── banner.jpg              # Main Irth Platform repository banner
+│   ├── banner.jpg              # Main Al-Irth Platform repository banner
 │   └── thumbnails/             # Uniform 16:9 preview images (under 150KB)
 │       ├── adala-benchmark.jpg
 │       ├── quran-layout.jpg
